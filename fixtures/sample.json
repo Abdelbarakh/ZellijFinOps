@@ -1,0 +1,218 @@
+[
+  {
+    "date": "2026-01-28",
+    "provider": "AWS",
+    "service": "EC2",
+    "resource": "worker-a",
+    "cost": 759.5,
+    "currency": "USD",
+    "utilization": 5
+  },
+  {
+    "date": "2026-01-28",
+    "provider": "AWS",
+    "service": "RDS",
+    "resource": "database",
+    "cost": 539.0,
+    "currency": "USD",
+    "utilization": 55
+  },
+  {
+    "date": "2026-01-28",
+    "provider": "Azure",
+    "service": "VM",
+    "resource": "compute-b",
+    "cost": 607.6,
+    "currency": "USD",
+    "utilization": 42
+  },
+  {
+    "date": "2026-01-28",
+    "provider": "GCP",
+    "service": "Cloud Storage",
+    "resource": "archive",
+    "cost": 186.2,
+    "currency": "USD",
+    "utilization": null
+  },
+  {
+    "date": "2026-02-28",
+    "provider": "AWS",
+    "service": "EC2",
+    "resource": "worker-a",
+    "cost": 744.0,
+    "currency": "USD",
+    "utilization": 5
+  },
+  {
+    "date": "2026-02-28",
+    "provider": "AWS",
+    "service": "RDS",
+    "resource": "database",
+    "cost": 528.0,
+    "currency": "USD",
+    "utilization": 55
+  },
+  {
+    "date": "2026-02-28",
+    "provider": "Azure",
+    "service": "VM",
+    "resource": "compute-b",
+    "cost": 595.2,
+    "currency": "USD",
+    "utilization": 42
+  },
+  {
+    "date": "2026-02-28",
+    "provider": "GCP",
+    "service": "Cloud Storage",
+    "resource": "archive",
+    "cost": 182.4,
+    "currency": "USD",
+    "utilization": null
+  },
+  {
+    "date": "2026-03-28",
+    "provider": "AWS",
+    "service": "EC2",
+    "resource": "worker-a",
+    "cost": 937.75,
+    "currency": "USD",
+    "utilization": 5
+  },
+  {
+    "date": "2026-03-28",
+    "provider": "AWS",
+    "service": "RDS",
+    "resource": "database",
+    "cost": 665.5,
+    "currency": "USD",
+    "utilization": 55
+  },
+  {
+    "date": "2026-03-28",
+    "provider": "Azure",
+    "service": "VM",
+    "resource": "compute-b",
+    "cost": 750.2,
+    "currency": "USD",
+    "utilization": 42
+  },
+  {
+    "date": "2026-03-28",
+    "provider": "GCP",
+    "service": "Cloud Storage",
+    "resource": "archive",
+    "cost": 229.9,
+    "currency": "USD",
+    "utilization": null
+  },
+  {
+    "date": "2026-04-28",
+    "provider": "AWS",
+    "service": "EC2",
+    "resource": "worker-a",
+    "cost": 922.25,
+    "currency": "USD",
+    "utilization": 5
+  },
+  {
+    "date": "2026-04-28",
+    "provider": "AWS",
+    "service": "RDS",
+    "resource": "database",
+    "cost": 654.5,
+    "currency": "USD",
+    "utilization": 55
+  },
+  {
+    "date": "2026-04-28",
+    "provider": "Azure",
+    "service": "VM",
+    "resource": "compute-b",
+    "cost": 737.8,
+    "currency": "USD",
+    "utilization": 42
+  },
+  {
+    "date": "2026-04-28",
+    "provider": "GCP",
+    "service": "Cloud Storage",
+    "resource": "archive",
+    "cost": 226.1,
+    "currency": "USD",
+    "utilization": null
+  },
+  {
+    "date": "2026-05-28",
+    "provider": "AWS",
+    "service": "EC2",
+    "resource": "worker-a",
+    "cost": 906.75,
+    "currency": "USD",
+    "utilization": 5
+  },
+  {
+    "date": "2026-05-28",
+    "provider": "AWS",
+    "service": "RDS",
+    "resource": "database",
+    "cost": 643.5,
+    "currency": "USD",
+    "utilization": 55
+  },
+  {
+    "date": "2026-05-28",
+    "provider": "Azure",
+    "service": "VM",
+    "resource": "compute-b",
+    "cost": 725.4,
+    "currency": "USD",
+    "utilization": 42
+  },
+  {
+    "date": "2026-05-28",
+    "provider": "GCP",
+    "service": "Cloud Storage",
+    "resource": "archive",
+    "cost": 222.3,
+    "currency": "USD",
+    "utilization": null
+  },
+  {
+    "date": "2026-06-28",
+    "provider": "AWS",
+    "service": "EC2",
+    "resource": "worker-a",
+    "cost": 1100.5,
+    "currency": "USD",
+    "utilization": 5
+  },
+  {
+    "date": "2026-06-28",
+    "provider": "AWS",
+    "service": "RDS",
+    "resource": "database",
+    "cost": 781.0,
+    "currency": "USD",
+    "utilization": 55
+  },
+  {
+    "date": "2026-06-28",
+    "provider": "Azure",
+    "service": "VM",
+    "resource": "compute-b",
+    "cost": 880.4,
+    "currency": "USD",
+    "utilization": 42
+  },
+  {
+    "date": "2026-06-28",
+    "provider": "GCP",
+    "service": "Cloud Storage",
+    "resource": "archive",
+    "cost": 269.8,
+    "currency": "USD",
+    "utilization": null
+  }
+]
